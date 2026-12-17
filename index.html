@@ -205,7 +205,9 @@
     h2{break-after:avoid} .gap, section{break-inside:avoid-page}
     a{color:#000; text-decoration:none}
   }
-  .annex img.qr{display:block; width:180px; height:auto; margin:1rem 0 0}
+  .annex .qr-row{display:flex; align-items:center; gap:1.25rem; flex-wrap:wrap; margin-top:1rem}
+  .annex .qr-row img.qr{display:block; width:160px; height:auto; margin:0}
+  .annex .qr-row a{overflow-wrap:anywhere}
 </style>
 </head>
 <body>
@@ -411,6 +413,11 @@
     <section id="annex-b" class="annex">
       <h2>Annex B. How this agenda was developed</h2>
       <p>This agenda builds on the FAO workshop &ldquo;Leveraging Evidence for Effective Anticipatory Action&rdquo; (Rome, 20&ndash;21 April 2026), which brought together more than 50 speakers and 150 participants from UN agencies, governments, donors, research institutions and NGOs. It has since been informed by discussions at the WFP Global Impact Evaluation Forum (Geneva, September 2026), the ISDC roundtable on evidence in fragile settings (Berlin, September 2026), and bilateral consultations with partners. It remains a living document and will continue to evolve through the contributions of participating stakeholders.</p>
+      <p>Scan the QR code or follow the link to access the findings from the workshop:</p>
+      <div class="qr-row">
+        <img class="qr" src="qr.png" alt="QR code linking to the findings from the FAO workshop, Rome, April 2026" width="160" height="160">
+        <a href="https://kamrankniazi.github.io/AAevaluationFAO/">kamrankniazi.github.io/AAevaluationFAO</a>
+      </div>
     </section>
   </main>
 </div>
